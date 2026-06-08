@@ -1,0 +1,911 @@
+/* ==================================================
+   NATHALIA ❤️ | 5 ANOS DE NÓS
+   STYLE.CSS FINAL
+================================================== */
+
+/* RESET */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:#080b14;
+
+    color:#fff;
+
+    overflow-x:hidden;
+
+    line-height:1.7;
+}
+
+/* ==================================================
+   SCROLLBAR
+================================================== */
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#0b1020;
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#ff7ab8;
+
+    border-radius:20px;
+}
+
+/* ==================================================
+   FUNDO
+================================================== */
+
+#stars{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    z-index:-2;
+
+    background:
+    radial-gradient(
+        circle at top,
+        #1c2547,
+        #080b14 70%
+    );
+}
+
+#petals{
+
+    position:fixed;
+
+    inset:0;
+
+    pointer-events:none;
+
+    z-index:-1;
+}
+
+/* ==================================================
+   INTRO
+================================================== */
+
+#intro{
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:30px;
+}
+
+.intro-content{
+
+    max-width:800px;
+}
+
+.small{
+
+    color:#ff7ab8;
+
+    margin-bottom:20px;
+
+    letter-spacing:2px;
+}
+
+.intro-content h1{
+
+    font-family:'Playfair Display',serif;
+
+    font-size:6rem;
+
+    margin-bottom:20px;
+
+    text-shadow:
+    0 0 20px rgba(255,122,184,.4);
+}
+
+.intro-content p{
+
+    font-size:1.3rem;
+
+    color:#ddd;
+}
+
+#enterBtn{
+
+    margin-top:40px;
+}
+
+/* ==================================================
+   BOTÕES
+================================================== */
+
+button{
+
+    border:none;
+
+    cursor:pointer;
+
+    padding:16px 34px;
+
+    border-radius:50px;
+
+    font-size:1rem;
+
+    font-weight:600;
+
+    color:white;
+
+    background:
+    linear-gradient(
+        135deg,
+        #ff5fa2,
+        #ff89c3
+    );
+
+    transition:.35s;
+}
+
+button:hover{
+
+    transform:
+    translateY(-4px);
+
+    box-shadow:
+    0 15px 35px rgba(255,95,162,.35);
+}
+
+/* ==================================================
+   MAIN
+================================================== */
+
+#siteContent{
+    display:none;
+}
+
+/* ==================================================
+   HERO
+================================================== */
+
+.hero{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:40px;
+}
+
+.hero-content{
+
+    max-width:900px;
+}
+
+.tag{
+
+    display:inline-block;
+
+    margin-bottom:30px;
+
+    padding:12px 24px;
+
+    border-radius:50px;
+
+    background:
+    rgba(255,255,255,.08);
+
+    border:
+    1px solid rgba(255,255,255,.12);
+
+    backdrop-filter:blur(20px);
+}
+
+.hero h1{
+
+    font-family:'Playfair Display',serif;
+
+    font-size:5rem;
+
+    margin-bottom:25px;
+}
+
+.hero p{
+
+    font-size:1.3rem;
+
+    color:#d9d9d9;
+}
+
+/* ==================================================
+   SEÇÕES
+================================================== */
+
+section{
+
+    padding:100px 25px;
+}
+
+section h2{
+
+    text-align:center;
+
+    margin-bottom:50px;
+
+    font-size:2.7rem;
+
+    font-family:'Playfair Display',serif;
+}
+
+/* ==================================================
+   GLASS
+================================================== */
+
+.card,
+.timeline-item,
+.theo-card,
+#reasonBox{
+
+    background:
+    rgba(255,255,255,.06);
+
+    border:
+    1px solid rgba(255,255,255,.10);
+
+    backdrop-filter:blur(18px);
+
+    box-shadow:
+    0 10px 35px rgba(0,0,0,.2);
+}
+
+/* ==================================================
+   CONTADOR
+================================================== */
+
+.counter{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+    gap:20px;
+}
+
+.card{
+
+    width:160px;
+
+    text-align:center;
+
+    border-radius:25px;
+
+    padding:30px;
+}
+
+.card span{
+
+    display:block;
+
+    font-size:2.8rem;
+
+    font-weight:700;
+
+    color:#ff92cb;
+}
+
+.card small{
+
+    color:#cfcfcf;
+}
+
+/* ==================================================
+   TIMELINE
+================================================== */
+
+.timeline{
+
+    max-width:950px;
+
+    margin:auto;
+}
+
+.timeline-item{
+
+    padding:25px;
+
+    border-radius:20px;
+
+    margin-bottom:25px;
+}
+
+.timeline-item span{
+
+    display:block;
+
+    margin-bottom:10px;
+
+    color:#ff92cb;
+
+    font-weight:600;
+
+    font-size:1.15rem;
+}
+
+.timeline-item p{
+
+    color:#d8d8d8;
+}
+
+.theo{
+
+    border:2px solid
+    rgba(255,214,102,.6);
+}
+
+/* ==================================================
+   GALERIA
+================================================== */
+
+.gallery-grid{
+
+    max-width:1200px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(280px,1fr));
+
+    gap:25px;
+}
+
+.gallery-grid img{
+
+    width:100%;
+
+    height:350px;
+
+    object-fit:cover;
+
+    border-radius:25px;
+
+    cursor:pointer;
+
+    transition:.4s;
+}
+
+.gallery-grid img:hover{
+
+    transform:
+    scale(1.04);
+
+    box-shadow:
+    0 20px 40px rgba(0,0,0,.4);
+}
+
+/* ==================================================
+   THEO
+================================================== */
+
+.theo-card{
+
+    max-width:850px;
+
+    margin:auto;
+
+    text-align:center;
+
+    padding:50px;
+
+    border-radius:30px;
+}
+
+.theo-card h3{
+
+    font-size:2.2rem;
+
+    margin-bottom:20px;
+}
+
+.theo-card p{
+
+    color:#ddd;
+}
+
+.family{
+
+    margin-top:25px;
+
+    color:#ff92cb;
+
+    font-weight:600;
+
+    font-size:1.1rem;
+}
+
+/* ==================================================
+   CARTA
+================================================== */
+
+.letter-section{
+
+    text-align:center;
+}
+
+#letter{
+
+    display:none;
+
+    max-width:850px;
+
+    margin:40px auto 0;
+
+    background:white;
+
+    color:#333;
+
+    padding:50px;
+
+    border-radius:25px;
+
+    text-align:left;
+
+    box-shadow:
+    0 20px 50px rgba(0,0,0,.3);
+}
+
+#letter p{
+
+    margin-bottom:15px;
+}
+
+.signature{
+
+    margin-top:30px;
+
+    font-weight:bold;
+}
+
+/* ==================================================
+   MOTIVOS
+================================================== */
+
+.reasons{
+
+    text-align:center;
+}
+
+#reasonBox{
+
+    max-width:800px;
+
+    min-height:140px;
+
+    margin:auto;
+
+    border-radius:25px;
+
+    padding:40px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    font-size:1.4rem;
+
+    margin-bottom:30px;
+}
+
+/* ==================================================
+   FINAL
+================================================== */
+
+.final-message{
+
+    min-height:80vh;
+
+    text-align:center;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+}
+
+#typingText{
+
+    max-width:900px;
+
+    margin-bottom:40px;
+
+    white-space:pre-line;
+
+    line-height:2;
+}
+
+.final-family{
+
+    color:#ff92cb;
+
+    font-size:1.8rem;
+
+    margin-bottom:20px;
+}
+
+/* ==================================================
+   REVEAL APPLE STYLE
+================================================== */
+
+.reveal{
+
+    opacity:0;
+
+    transform:
+    translateY(70px);
+
+    transition:
+    opacity 1s ease,
+    transform 1s ease;
+}
+
+.reveal.active{
+
+    opacity:1;
+
+    transform:
+    translateY(0);
+}
+
+/* ==================================================
+   LIGHTBOX
+================================================== */
+
+.lightbox{
+
+    position:fixed;
+
+    inset:0;
+
+    background:
+    rgba(0,0,0,.95);
+
+    display:none;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:9999;
+}
+
+.lightbox.active{
+
+    display:flex;
+}
+
+.lightbox img{
+
+    max-width:90%;
+
+    max-height:90%;
+
+    border-radius:20px;
+
+    box-shadow:
+    0 0 40px rgba(255,255,255,.15);
+}
+
+.lightbox-close{
+
+    position:absolute;
+
+    right:30px;
+
+    top:20px;
+
+    font-size:45px;
+
+    cursor:pointer;
+}
+
+/* ==================================================
+   CORAÇÕES MOUSE
+================================================== */
+
+.heart{
+
+    position:fixed;
+
+    pointer-events:none;
+
+    z-index:999;
+
+    animation:
+    heartFloat 1.5s linear forwards;
+}
+
+@keyframes heartFloat{
+
+    from{
+
+        opacity:1;
+
+        transform:
+        translateY(0)
+        scale(1);
+    }
+
+    to{
+
+        opacity:0;
+
+        transform:
+        translateY(-80px)
+        scale(1.8);
+    }
+}
+
+/* ==================================================
+   ANIMAÇÕES
+================================================== */
+
+@keyframes pulseGlow{
+
+    0%{
+        box-shadow:
+        0 0 0 rgba(255,122,184,0);
+    }
+
+    50%{
+        box-shadow:
+        0 0 30px rgba(255,122,184,.25);
+    }
+
+    100%{
+        box-shadow:
+        0 0 0 rgba(255,122,184,0);
+    }
+}
+
+.theo-card{
+
+    animation:
+    pulseGlow 5s infinite;
+}
+
+/* ==================================================
+   RESPONSIVO
+================================================== */
+
+@media(max-width:900px){
+
+    .hero h1{
+
+        font-size:3.5rem;
+    }
+
+    .intro-content h1{
+
+        font-size:4rem;
+    }
+
+    section h2{
+
+        font-size:2rem;
+    }
+}
+
+@media(max-width:768px){
+
+    .counter{
+
+        gap:15px;
+    }
+
+    .card{
+
+        width:130px;
+        padding:20px;
+    }
+
+    .card span{
+
+        font-size:2rem;
+    }
+
+    .gallery-grid img{
+
+        height:280px;
+    }
+
+    #letter{
+
+        padding:30px;
+    }
+
+    .hero h1{
+
+        font-size:3rem;
+    }
+
+    .intro-content h1{
+
+        font-size:3rem;
+    }
+
+    .intro-content p{
+
+        font-size:1.1rem;
+    }
+}
+
+@media(max-width:480px){
+
+    .card{
+
+        width:110px;
+    }
+
+    .card span{
+
+        font-size:1.7rem;
+    }
+
+    .hero h1{
+
+        font-size:2.5rem;
+    }
+
+    .final-family{
+
+        font-size:1.2rem;
+    }
+}
+/* ==========================================
+   FINAL CINEMATOGRÁFICO
+========================================== */
+
+.forever-container{
+
+    margin-top:80px;
+
+    text-align:center;
+
+    opacity:0;
+
+    transform:translateY(50px);
+
+    transition:all 2.5s ease;
+}
+
+.forever-container.show{
+
+    opacity:1;
+
+    transform:translateY(0);
+}
+
+.infinity-symbol{
+
+    font-size:90px;
+
+    margin-bottom:20px;
+
+    color:#ffd700;
+
+    text-shadow:
+    0 0 15px rgba(255,215,0,.5),
+    0 0 35px rgba(255,215,0,.4),
+    0 0 60px rgba(255,215,0,.3);
+
+    animation:
+    infinityGlow 4s infinite alternate;
+}
+
+#foreverText{
+
+    font-family:'Playfair Display',serif;
+
+    font-size:5rem;
+
+    font-weight:700;
+
+    background:
+    linear-gradient(
+        90deg,
+        #fff3b0,
+        #ffd700,
+        #fff8dc,
+        #ffd700
+    );
+
+    background-size:300% auto;
+
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+
+    animation:
+    goldFlow 6s linear infinite;
+
+    opacity:0;
+}
+
+.gold-subtitle{
+
+    margin-top:20px;
+
+    font-size:1.3rem;
+
+    letter-spacing:2px;
+
+    color:#ffe8a3;
+
+    opacity:0;
+}
+
+@keyframes goldFlow{
+
+    0%{
+        background-position:0% center;
+    }
+
+    100%{
+        background-position:300% center;
+    }
+}
+
+@keyframes infinityGlow{
+
+    from{
+
+        text-shadow:
+        0 0 15px rgba(255,215,0,.3),
+        0 0 35px rgba(255,215,0,.2);
+    }
+
+    to{
+
+        text-shadow:
+        0 0 25px rgba(255,215,0,.8),
+        0 0 55px rgba(255,215,0,.6),
+        0 0 80px rgba(255,215,0,.4);
+    }
+}
